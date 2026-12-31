@@ -1,5 +1,5 @@
-FROM gcc :latest
+FROM gcc:latest
 WORKDIR /app
 COPY . .
-RUN gcc -o server main.c
-CMD [" ./server"]
+RUN gcc -o server app.c
+CMD ["./server"]
